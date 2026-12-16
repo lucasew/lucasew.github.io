@@ -1,4 +1,5 @@
 import { defineConfig } from 'astro/config'
+import { unified } from '@astrojs/markdown-remark'
 import mdx from '@astrojs/mdx'
 import sentry from '@sentry/astro'
 import tailwindcss from '@tailwindcss/vite'
@@ -23,7 +24,9 @@ export default defineConfig({
   publicDir: 'static',
   outDir: 'public',
   markdown: {
-    remarkPlugins: [remarkColocatedImages],
+    processor: unified({
+      remarkPlugins: [remarkColocatedImages],
+    }),
   },
   integrations: [mdx(), sentry(sentryOptions)],
   vite: {
