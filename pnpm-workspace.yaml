@@ -3,4 +3,5 @@ allowBuilds:
   dprint: true
   esbuild: true
   sharp: true
-
+minimumReleaseAgeExclude:
+  - astro@7.5.2
