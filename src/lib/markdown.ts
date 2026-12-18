@@ -7,6 +7,9 @@ const md = new MarkdownIt({
   typographer: true,
 })
 
+// markdown-it v15 disables fuzzy links by default; keep the v14 behavior.
+md.linkify.set({ fuzzyLink: true })
+
 const defaultLinkOpen = md.renderer.rules.link_open
 md.renderer.rules.link_open = (tokens: any[], idx: number, options: any, env: any, self: any) => {
   const token = tokens[idx]
