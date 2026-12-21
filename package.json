@@ -14,7 +14,7 @@
     "@tailwindcss/vite": "^4.1.14",
     "astro": "^7.5.2",
     "daisyui": "^5.8.3",
-    "dprint": "^0.67.0",
+    "dprint": "^0.66.3",
     "gray-matter": "^4.0.3",
     "markdown-it": "^15.1.0",
     "tailwindcss": "^4.1.14"
